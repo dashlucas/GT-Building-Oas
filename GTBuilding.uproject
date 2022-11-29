@@ -52,6 +52,11 @@
 			"Name": "VivoxCore",
 			"Enabled": true,
 			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/d4d29cc6d06f484b9e02caa32b1acf8f"
+		},
+		{
+			"Name": "NotYetEditorMode",
+			"Enabled": true,
+			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/2a17861d1bf24e97aa15fbd348c63584"
 		}
 	]
 }
