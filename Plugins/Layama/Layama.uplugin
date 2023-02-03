@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Layama",
+	"Description": "Motiva Layama Exporter",
+	"Category": "Other",
+	"CreatedBy": "Motiva",
+	"CreatedByURL": "https://www.motivacg.com",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": true,
+	"EnabledByDefault": true,
+	"Modules": [
+    {
+      "Name": "Layama",
+      "Type": "Editor",
+      "LoadingPhase": "Default",
+      "WhitelistPlatforms": [ "Win64", "Win32" ]
+    }
+	]
+}
