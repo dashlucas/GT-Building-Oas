@@ -57,6 +57,10 @@
 			"Name": "NotYetEditorMode",
 			"Enabled": true,
 			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/2a17861d1bf24e97aa15fbd348c63584"
+		},
+		{
+			"Name": "Layama",
+			"Enabled": true
 		}
 	]
 }
